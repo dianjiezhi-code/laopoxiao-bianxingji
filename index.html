@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>老破小变形记 - 房子是租的，但生活不是。</title>
+    <meta name="description" content="专注出租屋改造攻略，花最少的钱把老破小变成理想家。租房改造、收纳技巧、家居好物推荐，让每个租房的人都住得舒服。">
+    <meta name="keywords" content="出租屋改造, 租房改造, 老破小改造, 出租屋收纳, 家居改造">
+    <link rel="canonical" href="https://laopoxiao-bianxingji.pages.dev">
+    <link rel="stylesheet" href="/style.css">
+    <!-- Google AdSense (上线后替换为真实ID) -->
+    <meta name="google-adsense-account" content="ca-pub-xxxxxxxxxxxxxxxx">
+</head>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans SC", sans-serif; line-height: 1.8; color: #333; background: #fafafa; }
+        .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+        
+        .site-header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 60px 0 40px; text-align: center; }
+        .site-title { font-size: 2.5em; font-weight: 800; margin-bottom: 10px; }
+        .site-title a { color: white; text-decoration: none; }
+        .site-slogan { font-size: 1.1em; opacity: 0.9; font-style: italic; }
+        .main-nav { margin-top: 20px; }
+        .main-nav a { color: white; margin: 0 15px; text-decoration: none; padding: 5px 15px; border-radius: 20px; background: rgba(255,255,255,0.15); }
+        
+        .category-section { margin: 40px 0; }
+        .category-title { font-size: 1.5em; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid #667eea; color: #333; }
+        .article-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+        
+        .article-card { background: white; border-radius: 12px; padding: 25px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); transition: transform 0.2s; }
+        .article-card:hover { transform: translateY(-3px); box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+        .article-card h2 { font-size: 1.1em; margin: 12px 0; }
+        .article-card h2 a { color: #333; text-decoration: none; }
+        .article-card h2 a:hover { color: #667eea; }
+        .article-excerpt { color: #666; font-size: 0.9em; margin: 8px 0; line-height: 1.6; }
+        .article-date { color: #999; font-size: 0.8em; }
+        
+        .category-tag { display: inline-block; background: #667eea; color: white; padding: 3px 10px; border-radius: 20px; font-size: 0.75em; }
+        
+        .site-footer { background: #333; color: #999; text-align: center; padding: 40px 0; margin-top: 60px; }
+        .footer-small { font-size: 0.85em; margin-top: 5px; }
+        
+        /* 文章页面样式 */
+        .article-content { padding: 40px 0; }
+        .article-header { margin-bottom: 30px; }
+        .article-header h1 { font-size: 1.8em; margin: 15px 0; color: #222; }
+        .article-header time { color: #999; font-size: 0.9em; }
+        .article-body { font-size: 1.05em; color: #444; }
+        .article-body p { margin: 15px 0; }
+        .tips-list { margin: 20px 0 20px 20px; }
+        .tips-list li { margin: 10px 0; line-height: 1.8; }
+        
+        .related-articles { margin-top: 40px; padding-top: 20px; border-top: 1px solid #eee; }
+        .related-articles h3 { margin-bottom: 15px; }
+        .related-articles ul { list-style: none; }
+        .related-articles li { margin: 8px 0; }
+        .related-articles a { color: #667eea; text-decoration: none; }
+        
+        .about-page { padding: 40px 0; max-width: 700px; margin: 0 auto; }
+        .about-page h1 { font-size: 2em; margin-bottom: 30px; }
+        .about-page p { margin: 15px 0; font-size: 1.05em; line-height: 2; }
+        
+        @media (max-width: 640px) {
+            .site-title { font-size: 1.8em; }
+            .article-grid { grid-template-columns: 1fr; }
+            .article-header h1 { font-size: 1.4em; }
+        }
+        
+        .ad-slot { min-height: 90px; background: #f5f5f5; text-align: center; line-height: 90px; margin: 20px 0; border-radius: 8px; color: #999; font-size: 14px; }
+    </style>
+    
+<body>
+    <header class="site-header">
+        <div class="container">
+            <div class="logo-area">
+                <h1 class="site-title"><a href="/">老破小变形记</a></h1>
+                <p class="site-slogan">房子是租的，但生活不是。</p>
+            </div>
+            <nav class="main-nav">
+                <a href="/">首页</a>
+                <a href="/about.html">关于</a>
+            </nav>
+        </div>
+    </header>
+    
+    <main>
+        <div class="container">
+            <section class="hero" style="text-align:center;padding:30px 0;">
+                <p style="font-size:1.1em;color:#666;">花最少的钱，把老破小变成理想家。<br>50篇出租屋改造干货，从卧室到阳台，从收纳到省钱，手把手教你改造。</p>
+                <!-- AdSense广告位 -->
+                <div class="ad-slot">广告位 - Google AdSense</div>
+            </section>
+            
+            
+        <section class="category-section">
+            <h2 class="category-title">🏠 综合改造</h2>
+            <div class="article-grid">
+                <article class="article-card">
+            <span class="category-tag">综合改造</span>
+            <h2><a href="/article/zhengti-gaizao-300yuan.html">300元预算！整间出租屋改造实战，房东看完惊呆了</a></h2>
+            <p class="article-excerpt">预算只有300元怎么改造出租屋？手把手教你花小钱办大事。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">综合改造</span>
+            <h2><a href="/article/zhengti-gaizao-1000yuan.html">1000元出租屋改造全记录，前后对比太震撼了</a></h2>
+            <p class="article-excerpt">1000元预算改造整间出租屋，从老破小到ins风，附详细清单。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">综合改造</span>
+            <h2><a href="/article/gaizao-wuge-buzhou.html">出租屋改造不想花冤枉钱？按这5步走，效果翻倍</a></h2>
+            <p class="article-excerpt">出租屋改造的正确顺序：先规划再动手。5个步骤让你少花一半钱。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+            </div>
+        </section>
+        <section class="category-section">
+            <h2 class="category-title">🛏️ 卧室改造</h2>
+            <div class="article-grid">
+                <article class="article-card">
+            <span class="category-tag">卧室改造</span>
+            <h2><a href="/article/woshi-xiaohuazhuangtai.html">不到10平米的卧室怎么装？这6个技巧让空间大1倍</a></h2>
+            <p class="article-excerpt">小卧室改造技巧，利用空间视觉放大术，10平米住出20平米的感觉。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">卧室改造</span>
+            <h2><a href="/article/woshi-chuangwei-buyi.html">出租屋卧室改造千万别买这5样东西！买了准后悔</a></h2>
+            <p class="article-excerpt">出租屋卧室改造避坑指南，这些网红家居用品千万不要买。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">卧室改造</span>
+            <h2><a href="/article/woshi-chuangdan-dengju.html">卧室改造从换床品开始：100元打造高级感卧室</a></h2>
+            <p class="article-excerpt">换一套床品就能让卧室脱胎换骨，附高颜值平价床品推荐。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">卧室改造</span>
+            <h2><a href="/article/woshi-qiangmian-gaizao.html">出租屋墙面拯救计划：不刷墙也能让墙面焕然一新</a></h2>
+            <p class="article-excerpt">房东不让刷墙？用这6种方法，不伤墙面也能让出租屋大变样。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">卧室改造</span>
+            <h2><a href="/article/woshi-yigui-shouna.html">出租屋衣柜太小不够用？10个收纳技巧空间翻倍</a></h2>
+            <p class="article-excerpt">衣柜收纳技巧大全，衣服多的女生必看，花几十块让衣柜大3倍。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">卧室改造</span>
+            <h2><a href="/article/woshi-yidong-jiaju.html">出租屋不想买大件家具？这8件移动家具租房党必备</a></h2>
+            <p class="article-excerpt">搬家方便、不占地方、好看实用——适合租房党的移动家具推荐。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+            </div>
+        </section>
+        <section class="category-section">
+            <h2 class="category-title">🍳 厨房改造</h2>
+            <div class="article-grid">
+                <article class="article-card">
+            <span class="category-tag">厨房改造</span>
+            <h2><a href="/article/chufang-gaizao-200yuan.html">200元爆改出租屋厨房：脏乱差变网红厨房</a></h2>
+            <p class="article-excerpt">房东看到都惊了。200块让老旧厨房变身ins风，附购买清单。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">厨房改造</span>
+            <h2><a href="/article/chufang-chugui-shouna.html">出租屋厨房收纳终极方案：小厨房也能井井有条</a></h2>
+            <p class="article-excerpt">开放式置物架、墙面挂篮、磁吸收纳……小厨房收纳照着抄就行。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">厨房改造</span>
+            <h2><a href="/article/chufang-dianda-tuijian.html">出租屋厨房必备的5件小家电：不占地方做饭幸福感翻倍</a></h2>
+            <p class="article-excerpt">一个人住也要好好吃饭，适合租房党的迷你厨房电器推荐。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">厨房改造</span>
+            <h2><a href="/article/chufang-youping-qingjie.html">出租屋厨房油污重灾区怎么清洁？3招搞定陈年油垢</a></h2>
+            <p class="article-excerpt">抽油烟机、灶台、墙面油污清洁方法大全，不用请保洁自己搞定。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">厨房改造</span>
+            <h2><a href="/article/chufang-danren-canzhuo.html">出租屋没有餐厅？一张小餐桌的5种神仙用法</a></h2>
+            <p class="article-excerpt">小户型餐桌选购指南，多功能折叠桌推荐，一桌多用省空间。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+            </div>
+        </section>
+        <section class="category-section">
+            <h2 class="category-title">🌿 阳台改造</h2>
+            <div class="article-grid">
+                <article class="article-card">
+            <span class="category-tag">阳台改造</span>
+            <h2><a href="/article/yangtai-shouna-gaizao.html">出租屋阳台别只用来晾衣服！5种改造方案让阳台价值翻倍</a></h2>
+            <p class="article-excerpt">阳台改造方案合集：休闲区/书房/小花园/储物间/宠物区。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">阳台改造</span>
+            <h2><a href="/article/yangtai-zhongcai-qianping.html">出租屋阳台种菜全攻略：3平米小阳台实现蔬菜自由</a></h2>
+            <p class="article-excerpt">阳台种菜需要准备什么？怎么种？种什么？一篇说清楚。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">阳台改造</span>
+            <h2><a href="/article/yangtai-xiaoshufang.html">出租屋没有书房？阳台改造成办公区的5个方案</a></h2>
+            <p class="article-excerpt">在家办公党的福音，阳台改书房方案大全，附好物推荐。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">阳台改造</span>
+            <h2><a href="/article/yangtai-duorou-zhongzhi.html">阳台多肉植物怎么养？30元打造治愈系多肉小花园</a></h2>
+            <p class="article-excerpt">多肉爱好者必看！低成本打造阳台多肉花园，附品种推荐。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+            </div>
+        </section>
+        <section class="category-section">
+            <h2 class="category-title">🚿 卫生间改造</h2>
+            <div class="article-grid">
+                <article class="article-card">
+            <span class="category-tag">卫生间改造</span>
+            <h2><a href="/article/weishengjian-shouna-gaizao.html">出租屋卫生间不到3平米？这8个收纳技巧拯救你</a></h2>
+            <p class="article-excerpt">小卫生间收纳终极方案，利用墙面和角落，让卫生间清爽干净。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">卫生间改造</span>
+            <h2><a href="/article/weishengjian-mianpen-gongju.html">卫生间改造必备的7件神器，几十块钱让品质感翻倍</a></h2>
+            <p class="article-excerpt">增压花洒、免打孔置物架、感应灯……卫生间好物推荐。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">卫生间改造</span>
+            <h2><a href="/article/weishengjian-fangmei.html">出租屋卫生间发霉怎么办？一招根治，永不复发</a></h2>
+            <p class="article-excerpt">卫生间霉菌清除+预防全攻略，从根源解决发霉问题。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">卫生间改造</span>
+            <h2><a href="/article/weishengjian-fanshui.html">出租屋卫生间干湿分离的5种平价方案</a></h2>
+            <p class="article-excerpt">不用砸墙也能做干湿分离，浴帘/挡水条/淋浴房选购指南。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+            </div>
+        </section>
+        <section class="category-section">
+            <h2 class="category-title">📦 收纳技巧</h2>
+            <div class="article-grid">
+                <article class="article-card">
+            <span class="category-tag">收纳技巧</span>
+            <h2><a href="/article/shouna-daquan-jiqiao.html">出租屋收纳技巧大全：30个让空间翻倍的方法</a></h2>
+            <p class="article-excerpt">全屋收纳指南，从玄关到卧室，每个空间都有对应的收纳方案。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">收纳技巧</span>
+            <h2><a href="/article/shouna-qiangmian-liyong.html">出租屋墙面别空着！墙面的10种收纳妙用</a></h2>
+            <p class="article-excerpt">墙面收纳神器推荐：洞洞板/网格架/磁吸条/壁挂架……</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">收纳技巧</span>
+            <h2><a href="/article/shouna-chuangdi-kongjian.html">出租屋床底空间别浪费！3种方案让它变成超大储物区</a></h2>
+            <p class="article-excerpt">床底收纳箱、床架增高、气压杆床……床底空间利用大全。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">收纳技巧</span>
+            <h2><a href="/article/shouna-menhou-guaishi.html">出租屋门后空间利用：一个挂钩就能多出一个储物区</a></h2>
+            <p class="article-excerpt">门后挂钩、挂袋、鞋架，门后空间的N种利用方式。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">收纳技巧</span>
+            <h2><a href="/article/shouna-zhuomian-zhengli.html">出租屋书桌/化妆桌收纳：桌面乱糟糟的看过来</a></h2>
+            <p class="article-excerpt">桌面收纳好物推荐，数据线收纳、化妆品收纳、文具收纳方案。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">收纳技巧</span>
+            <h2><a href="/article/shouna-jijie-huannv.html">出租屋换季收纳攻略：衣服被子怎么收才不占地方</a></h2>
+            <p class="article-excerpt">换季衣物收纳、真空压缩袋使用技巧、换季收纳箱推荐。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">收纳技巧</span>
+            <h2><a href="/article/shouna-xiandaii-jiaju.html">租房党必知的10个收纳好物：便宜又好用</a></h2>
+            <p class="article-excerpt">平价收纳神器推荐，从拼多多到1688，淘宝上就能买到的收纳好物。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+            </div>
+        </section>
+        <section class="category-section">
+            <h2 class="category-title">🪑 家具改造</h2>
+            <div class="article-grid">
+                <article class="article-card">
+            <span class="category-tag">家具改造</span>
+            <h2><a href="/article/jiaju-gaizao-jihu.html">出租屋家具太丑怎么办？10个旧家具改造妙招</a></h2>
+            <p class="article-excerpt">贴纸/刷漆/换把手/盖布……旧家具改造大全，让旧家具重获新生。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">家具改造</span>
+            <h2><a href="/article/jiaju-pinpin-tuijian.html">租房党必买的10件平价家具：好看不贵搬家不心疼</a></h2>
+            <p class="article-excerpt">宜家平替推荐、1688家具合辑、淘宝平价家具店推荐。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">家具改造</span>
+            <h2><a href="/article/jiaju-manhe-zitai.html">出租屋沙发怎么选？租房党沙发选购终极指南</a></h2>
+            <p class="article-excerpt">沙发床推荐、懒人沙发测评、小户型沙发选购技巧。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">家具改造</span>
+            <h2><a href="/article/jiaju-zhuozi-zhuanyi.html">出租屋桌椅推荐：5款折叠桌+4款人体工学椅测评</a></h2>
+            <p class="article-excerpt">小户型桌椅选购指南，折叠桌推荐，平价人体工学椅测评。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">家具改造</span>
+            <h2><a href="/article/jiaju-guizi-zhuangpei.html">出租屋置物架选购指南：铁艺/木质/塑料哪种好？</a></h2>
+            <p class="article-excerpt">置物架选购攻略，落地置物架/墙面置物架/桌面置物架对比。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+            </div>
+        </section>
+        <section class="category-section">
+            <h2 class="category-title">💡 灯光改造</h2>
+            <div class="article-grid">
+                <article class="article-card">
+            <span class="category-tag">灯光改造</span>
+            <h2><a href="/article/dengguang-gaizao-jiqiao.html">出租屋灯光改造：几十块钱让房间氛围感拉满</a></h2>
+            <p class="article-excerpt">灯光改造是性价比最高的改造方式！暖光灯带/落地灯/串灯推荐。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">灯光改造</span>
+            <h2><a href="/article/dengguang-zhuodeng.html">出租屋台灯/落地灯怎么选？8款百元内高颜值灯具</a></h2>
+            <p class="article-excerpt">平价灯具推荐，学习台灯/氛围落地灯/床头灯选购指南。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">灯光改造</span>
+            <h2><a href="/article/dengguang-dengdai.html">出租屋氛围感神器：灯带怎么贴最好看？3种方案任你选</a></h2>
+            <p class="article-excerpt">LED灯带粘贴方案，床底/天花板/柜子边缘灯带布置技巧。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">灯光改造</span>
+            <h2><a href="/article/dengguang-chuanglian.html">出租屋窗帘选购指南：窗户不好看？换窗帘就对了</a></h2>
+            <p class="article-excerpt">遮光帘/纱帘/百叶窗选购攻略，窗帘改造前后对比。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+            </div>
+        </section>
+        <section class="category-section">
+            <h2 class="category-title">💰 省钱攻略</h2>
+            <div class="article-grid">
+                <article class="article-card">
+            <span class="category-tag">省钱攻略</span>
+            <h2><a href="/article/shengqian-mai-jiadian.html">出租屋买家电最省钱攻略：什么时候买折扣最大？</a></h2>
+            <p class="article-excerpt">家电购买时机攻略，双十一/618/百亿补贴怎么买最划算。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">省钱攻略</span>
+            <h2><a href="/article/shengqian-shenghuo-xiaomi.html">租房省钱小技巧：一个月房租能省下500块的10个方法</a></h2>
+            <p class="article-excerpt">水电费/网费/日常开销省钱技巧，租房不月光。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">省钱攻略</span>
+            <h2><a href="/article/shengqian-pinduoduo-jiaju.html">拼多多上能买的出租屋好物：9.9元到49.9元的神器推荐</a></h2>
+            <p class="article-excerpt">拼多多家居好物推荐，便宜又好用的出租屋神器合集。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">省钱攻略</span>
+            <h2><a href="/article/shengqian-wuliao-diy.html">出租屋DIY改造：不用花钱的10种改造方法</a></h2>
+            <p class="article-excerpt">废物利用、旧物改造、不花钱也能让房间变好看的妙招。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+            </div>
+        </section>
+        <section class="category-section">
+            <h2 class="category-title">⭐ 好物推荐</h2>
+            <div class="article-grid">
+                <article class="article-card">
+            <span class="category-tag">好物推荐</span>
+            <h2><a href="/article/haowu-qiangmiantie.html">出租屋墙面装饰好物推荐：不伤墙面的10种装饰方案</a></h2>
+            <p class="article-excerpt">无痕挂钩/可移除墙贴/挂布/照片墙……墙面装饰好物大全。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">好物推荐</span>
+            <h2><a href="/article/haowu-shenglin.html">出租屋香薰/绿植/装饰品推荐：花小钱让出租屋有家的感觉</a></h2>
+            <p class="article-excerpt">平价香薰推荐、好养的室内植物、高颜值装饰品清单。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">好物推荐</span>
+            <h2><a href="/article/haowu-dizhan-dian.html">出租屋地毯/地垫怎么选？全屋分区地毯搭配方案</a></h2>
+            <p class="article-excerpt">卧室地毯/门口地垫/浴室防滑垫/阳台地垫选购攻略。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">好物推荐</span>
+            <h2><a href="/article/haowu-chuangshi-tuijian.html">出租屋床上用品推荐：几十块买出几百块的质感</a></h2>
+            <p class="article-excerpt">纯棉四件套推荐、枕头选购、被子材质对比、平价床品店推荐。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+            </div>
+        </section>
+        <section class="category-section">
+            <h2 class="category-title">🐾 宠物改造</h2>
+            <div class="article-grid">
+                <article class="article-card">
+            <span class="category-tag">宠物改造</span>
+            <h2><a href="/article/chongwu-gaizao-jiqiao.html">养宠人出租屋改造指南：猫狗双全也能住得干净舒服</a></h2>
+            <p class="article-excerpt">宠物家庭出租屋改造方案，如何做到宠物舒服+家里干净。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">宠物改造</span>
+            <h2><a href="/article/chongwu-jiaju-tuijian.html">养猫人出租屋必备的10件好物：猫和主人都开心</a></h2>
+            <p class="article-excerpt">猫爬架/猫窝/猫抓板推荐，养猫家庭的平价家居好物。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">宠物改造</span>
+            <h2><a href="/article/chongwu-chufang-shouna.html">养宠物的家怎么收纳？宠物用品收纳终极方案</a></h2>
+            <p class="article-excerpt">宠物食品/玩具/用品收纳方案，养宠家庭收纳技巧大全。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+            </div>
+        </section>
+        <section class="category-section">
+            <h2 class="category-title">⚠️ 租房避坑</h2>
+            <div class="article-grid">
+                <article class="article-card">
+            <span class="category-tag">租房避坑</span>
+            <h2><a href="/article/bikeng-kanfang-jiancha.html">租房看房时一定要检查的10个地方，漏一个后悔一年</a></h2>
+            <p class="article-excerpt">租房看房检查清单，水电/墙面/门窗/马桶……照着这个清单查。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">租房避坑</span>
+            <h2><a href="/article/bikeng-heyue-shencha.html">租房合同里的5个隐形坑：中介不会告诉你的陷阱</a></h2>
+            <p class="article-excerpt">租房合同审查要点，押金/违约金/维修责任……签字前必看。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+<article class="article-card">
+            <span class="category-tag">租房避坑</span>
+            <h2><a href="/article/bikeng-tuifang-jiqiao.html">退租时怎么拿回全部押金？房东克扣押金的4个反击方法</a></h2>
+            <p class="article-excerpt">退租清洁技巧、押金维权方法、租房纠纷处理指南。</p>
+            <span class="article-date">2026-05-21</span>
+        </article>
+            </div>
+        </section>
+        </div>
+    </main>
+    
+    
+    <footer class="site-footer">
+        <div class="container">
+            <p>老破小变形记 - 房子是租的，但生活不是。</p>
+            <p class="footer-small">分享出租屋改造经验，让每个租房的人都能住得舒服。</p>
+            <p class="footer-small">© 2026 老破小变形记 - 保留所有权利</p>
+            <!-- AdSense广告位 -->
+            <div class="ad-slot" style="display:none;">广告位</div>
+        </div>
+    </footer>
+</body>
+</html>
